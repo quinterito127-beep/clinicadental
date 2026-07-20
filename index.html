@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Clínica Dental Vergel — Odontología integral</title>
+    <meta name="description"
+        content="Clínica Dental Vergel. Odontología general, estética dental y urgencias. Agenda tu cita en minutos.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Karla:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <a class="skip-link" href="#agenda">Saltar a agendar cita</a>
+
+    <!-- ===================== HEADER / PORTADA ===================== -->
+    <header class="portada">
+        <div class="portada__decoracion" aria-hidden="true">
+            <svg viewBox="0 0 200 200" class="portada__diente">
+                <path
+                    d="M100 30c-18 0-28 12-38 12-14 0-22-10-34-6-10 3-14 16-10 32 3 13 9 20 9 38 0 22 8 44 20 44 10 0 12-18 20-18s10 18 20 18c14 0 22-24 22-46 0-16 6-24 9-36 4-15 0-28-10-31-12-4-20 5-33 5-1 0-4-12 25-12z" />
+            </svg>
+            <span class="portada__mota portada__mota--1"></span>
+            <span class="portada__mota portada__mota--2"></span>
+            <span class="portada__mota portada__mota--3"></span>
+        </div>
+        <div class="portada__contenido">
+            <p class="portada__marca">
+                <svg viewBox="0 0 24 24" width="20" height="20" class="portada__isotipo" aria-hidden="true">
+                    <path
+                        d="M12 3c-2.2 0-4 1.4-6 1.4-1.6 0-2.5-1-3.8-.6C1 4.2.6 5.9 1 7.8c.4 1.5 1 2.3 1 4.4 0 2.6 1 5 2.3 5 1.1 0 1.4-2 2.3-2s1.2 2 2.3 2c1.6 0 2.6-2.7 2.6-5.3 0-1.8.6-2.7 1-4.1.4-1.7 0-3.2-1.2-3.6-1.4-.4-2.2.6-3.6.6-.1 0-.4-1.1 4.3-1.1z" />
+                </svg>
+                Clínica Dental Vergel
+            </p>
+            <h1 class="portada__eslogan">Sonrisas cuidadas,<br><em class="resaltado">sin prisas</em>.</h1>
+            <p class="portada__descripcion">Odontología general y estética dental, con horarios pensados para tu día a
+                día.</p>
+            <div class="portada__acciones">
+                <a href="#agenda" class="boton boton--primario portada__cta">Agendar cita</a>
+                <p class="portada__proxima" id="proxima-disponible" aria-live="polite"></p>
+            </div>
+            <dl class="portada__stats">
+                <div class="portada__stat">
+                    <dt>15+</dt>
+                    <dd>años de experiencia</dd>
+                </div>
+                <div class="portada__stat">
+                    <dt>4.9</dt>
+                    <dd>valoración promedio</dd>
+                </div>
+                <div class="portada__stat">
+                    <dt>2,000+</dt>
+                    <dd>pacientes atendidos</dd>
+                </div>
+            </dl>
+        </div>
+        <svg class="portada__onda" viewBox="0 0 400 40" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M0,20 C 60,40 100,0 160,18 C 220,36 260,4 320,20 C 350,28 380,14 400,20 L400,40 L0,40 Z"></path>
+        </svg>
+    </header>
+
+    <main>
+
+        <!-- ===================== INFO RÁPIDA ===================== -->
+        <section class="seccion info-rapida" aria-labelledby="info-rapida-titulo">
+            <p class="seccion__eyebrow">Servicios</p>
+            <h2 id="info-rapida-titulo" class="seccion__titulo">La clínica, en breve</h2>
+
+            <ul class="lista-servicios">
+                <li><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+                        <path
+                            d="M12 3c-2.5 0-4.5 1.6-6.5 1.6-1.7 0-2.8-1.2-4.2-.7-1.3.4-1.8 2-1.3 4 .4 1.6 1.1 2.5 1.1 4.8 0 2.8 1 5.5 2.5 5.5 1.3 0 1.5-2.2 2.5-2.2s1.3 2.2 2.5 2.2c1.8 0 2.8-3 2.8-5.8 0-2 .7-3 1.1-4.5.5-1.9 0-3.5-1.3-3.9-1.5-.5-2.5.6-4.1.6" />
+                    </svg>Odontología general</li>
+                <li><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+                        <path d="M12 2 14.5 9 22 9.5 16.3 14 18 21.5 12 17.3 6 21.5 7.7 14 2 9.5 9.5 9 12 2z" />
+                    </svg>Estética dental</li>
+                <li><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+                        <path d="M4 8h16M4 16h16M8 4v16M16 4v16" stroke="currentColor" stroke-width="1.6" fill="none"
+                            stroke-linecap="round" />
+                    </svg>Ortodoncia</li>
+                <li><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+                        <path d="M12 2 4 6v6c0 5 3.4 8.7 8 10 4.6-1.3 8-5 8-10V6l-8-4z" />
+                    </svg>Urgencias</li>
+                <li><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+                        <path d="M5 12c1.5-4 4-6 7-6s5.5 2 7 6c-1.5 4-4 6-7 6s-5.5-2-7-6z" fill="none"
+                            stroke="currentColor" stroke-width="1.6" />
+                        <circle cx="12" cy="12" r="2.2" />
+                    </svg>Limpieza dental</li>
+                <li><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+                        <path d="M9 3h6l1 4H8l1-4zM6 9h12l-1 12H7L6 9z" fill="none" stroke="currentColor"
+                            stroke-width="1.6" />
+                    </svg>Primera consulta</li>
+            </ul>
+
+            <div class="ficha-info">
+                <div class="ficha-info__dato">
+                    <span class="ficha-info__etiqueta">Horario</span>
+                    <p>Lunes a viernes: 8:00 a. m. – 6:00 p. m.<br>Sábados: 8:00 a. m. – 1:00 p. m.</p>
+                </div>
+                <div class="ficha-info__dato">
+                    <span class="ficha-info__etiqueta">Ubicación <em class="etiqueta-demo">Ubicación de prueba para
+                            demo</em></span>
+                    <p>Av. Los Próceres, Torre Médica Vergel, piso 3, consultorio 305.</p>
+                </div>
+            </div>
+
+            <div class="acciones-rapidas">
+                <a href="tel:+584247536744" class="boton boton--contorno">
+                    <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+                        <path
+                            d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z" />
+                    </svg>
+                    Llamar
+                </a>
+                <a href="https://wa.me/584247536744?text=Hola%2C%20quisiera%20informaci%C3%B3n%20sobre%20una%20cita"
+                    class="boton boton--whatsapp" target="_blank" rel="noopener">
+                    <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+                        <path
+                            d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3.1.8.8-3-.2-.3A8 8 0 1 1 12 20zm4.4-5.9c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.2-.6.8-.8 1-.1.2-.3.2-.5.1-.7-.3-1.4-.7-2-1.3-.5-.5-1-1.1-1.4-1.7-.1-.2 0-.4.1-.5.1-.1.2-.3.4-.4.1-.1.2-.3.2-.4.1-.2 0-.3 0-.5-.1-.1-.6-1.4-.8-1.9-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.2-.9.9-.9 2.2s1 2.6 1.1 2.8c.1.2 2 3 4.7 4.2.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.4-.6 1.6-1.1.2-.5.2-1 .1-1.1-.1-.1-.2-.2-.5-.3z" />
+                    </svg>
+                    WhatsApp
+                </a>
+            </div>
+        </section>
+
+        <!-- ===================== AGENDA ===================== -->
+        <section class="seccion agenda" id="agenda" aria-labelledby="agenda-titulo">
+            <p class="seccion__eyebrow">Reserva</p>
+            <h2 id="agenda-titulo" class="seccion__titulo">Agenda tu cita</h2>
+            <p class="agenda__ayuda">Completa los datos, elige fecha y hora, y te confirmamos al instante.</p>
+
+            <form id="formulario-cita" class="formulario-cita" novalidate>
+
+                <fieldset class="campo">
+                    <legend>Tipo de servicio *</legend>
+                    <div class="chips" id="grupo-servicio" role="group" aria-label="Tipo de servicio">
+                        <button type="button" class="chip" data-valor="Limpieza dental">Limpieza</button>
+                        <button type="button" class="chip" data-valor="Ortodoncia">Ortodoncia</button>
+                        <button type="button" class="chip" data-valor="Caries">Caries</button>
+                        <button type="button" class="chip" data-valor="Urgencia">Urgencia</button>
+                        <button type="button" class="chip" data-valor="Primera consulta">Primera consulta</button>
+                        <button type="button" class="chip" data-valor="Control">Control</button>
+                    </div>
+                    <input type="hidden" id="servicio" name="servicio" required>
+                    <p class="campo__error" id="error-servicio" role="alert" hidden>Elige un tipo de servicio.</p>
+                </fieldset>
+
+                <div class="campo">
+                    <label for="nombre">Nombre completo *</label>
+                    <input type="text" id="nombre" name="nombre" autocomplete="name" required>
+                </div>
+
+                <div class="fila-doble">
+                    <div class="campo">
+                        <label for="telefono">Teléfono *</label>
+                        <input type="tel" id="telefono" name="telefono" inputmode="tel" autocomplete="tel"
+                            placeholder="0424-7536744" required>
+                    </div>
+                    <div class="campo">
+                        <label for="edad">Edad *</label>
+                        <input type="number" id="edad" name="edad" min="1" max="120" inputmode="numeric" required>
+                    </div>
+                </div>
+
+                <fieldset class="campo">
+                    <legend>¿Nos visitas por primera vez? *</legend>
+                    <div class="opciones-radio" role="radiogroup">
+                        <label class="opcion-radio">
+                            <input type="radio" name="tipo-paciente" value="Paciente nuevo" required>
+                            <span>Paciente nuevo</span>
+                        </label>
+                        <label class="opcion-radio">
+                            <input type="radio" name="tipo-paciente" value="Paciente recurrente">
+                            <span>Paciente recurrente</span>
+                        </label>
+                    </div>
+                </fieldset>
+
+                <div class="campo">
+                    <label for="descripcion">Cuéntanos tu caso *</label>
+                    <textarea id="descripcion" name="descripcion" rows="3"
+                        placeholder="Describe brevemente tu situación o molestia" required></textarea>
+                </div>
+
+                <div class="campo">
+                    <label for="referencia">¿Cómo nos conociste? <span class="opcional">(opcional)</span></label>
+                    <select id="referencia" name="referencia">
+                        <option value="">Selecciona una opción</option>
+                        <option value="Google">Google</option>
+                        <option value="Recomendación">Recomendación</option>
+                        <option value="Redes sociales">Redes sociales</option>
+                        <option value="Otro">Otro</option>
+                    </select>
+                </div>
+
+                <fieldset class="campo">
+                    <legend>Horario de preferencia <span class="opcional">(opcional)</span></legend>
+                    <div class="opciones-radio" role="radiogroup">
+                        <label class="opcion-radio">
+                            <input type="radio" name="preferencia-horario" value="Mañana">
+                            <span>Mañana</span>
+                        </label>
+                        <label class="opcion-radio">
+                            <input type="radio" name="preferencia-horario" value="Tarde">
+                            <span>Tarde</span>
+                        </label>
+                    </div>
+                </fieldset>
+
+                <div class="campo">
+                    <label for="odontologo">Preferencia de odontólogo <span class="opcional">(opcional)</span></label>
+                    <select id="odontologo" name="odontologo">
+                        <option value="">Sin preferencia</option>
+                        <option value="Dra. Andrea Beltrán">Dra. Lyliana Gonzales</option>
+                    </select>
+                </div>
+
+                <div class="campo">
+                    <span class="campo__etiqueta-grupo">Elige el día *</span>
+                    <div class="calendario" id="calendario">
+                        <div class="calendario__cabecera">
+                            <button type="button" id="mes-anterior" class="calendario__nav" aria-label="Mes anterior">
+                                <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+                                    <path d="M15 5 8 12l7 7" fill="none" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </button>
+                            <p id="calendario-mes" class="calendario__mes" aria-live="polite"></p>
+                            <button type="button" id="mes-siguiente" class="calendario__nav" aria-label="Mes siguiente">
+                                <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+                                    <path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="calendario__dias-semana">
+                            <span>Lun</span><span>Mar</span><span>Mié</span><span>Jue</span><span>Vie</span><span>Sáb</span><span>Dom</span>
+                        </div>
+                        <div id="calendario-grilla" class="calendario__grilla"></div>
+                        <div class="calendario__leyenda">
+                            <span><i class="calendario__muestra calendario__muestra--disponible"></i>Disponible</span>
+                            <span><i class="calendario__muestra calendario__muestra--completo"></i>Completo</span>
+                            <span><i class="calendario__muestra calendario__muestra--seleccionado"></i>Elegido</span>
+                        </div>
+                    </div>
+                    <input type="hidden" id="fecha" name="fecha" required>
+                </div>
+
+                <div class="campo">
+                    <span class="campo__etiqueta-grupo">Elige la hora *</span>
+                    <div id="franjas-horarias" class="franjas-horarias" aria-live="polite">
+                        <p class="franjas-horarias__vacio">Elige primero un día en el calendario.</p>
+                    </div>
+                    <input type="hidden" id="hora" name="hora" required>
+                </div>
+
+                <button type="submit" class="boton boton--primario formulario-cita__enviar">Confirmar y enviar por
+                    WhatsApp</button>
+            </form>
+
+            <div id="confirmacion-cita" class="confirmacion-cita" hidden>
+                <svg viewBox="0 0 24 24" width="40" height="40" aria-hidden="true" class="confirmacion-cita__icono">
+                    <path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4L9 16.2z" />
+                </svg>
+                <h3>Tu cita ha sido registrada</h3>
+                <dl class="confirmacion-cita__resumen" id="resumen-cita"></dl>
+                <p class="confirmacion-cita__politica">Si necesitas cancelar o reprogramar, avísanos con al menos 12
+                    horas de anticipación respondiendo al mismo chat de WhatsApp.</p>
+                <button type="button" id="boton-calendario" class="boton boton--contorno">Guardar en calendario</button>
+                <button type="button" id="boton-nueva-cita" class="boton boton--texto">Agendar otra cita</button>
+            </div>
+        </section>
+
+        <!-- ===================== OPINIONES ===================== -->
+        <section class="seccion opiniones" aria-labelledby="opiniones-titulo">
+            <p class="seccion__eyebrow">Testimonios</p>
+            <h2 id="opiniones-titulo" class="seccion__titulo">Lo que cuentan nuestros pacientes</h2>
+            <div class="opiniones__grid">
+
+                <article class="tarjeta-opinion tarjeta-opinion--destacada">
+                    <svg class="tarjeta-opinion__comilla" viewBox="0 0 60 44" aria-hidden="true">
+                        <path
+                            d="M0 44V26.6C0 10.4 8.7 1.2 22 0l1.4 6.8c-8 1.7-12 6.8-12 15.3h11.4V44H0zm33.4 0V26.6c0-16.2 8.7-25.4 22-26.6l1.4 6.8c-8 1.7-12 6.8-12 15.3h11.4V44H33.4z" />
+                    </svg>
+                    <div class="tarjeta-opinion__cabecera">
+                        <span class="tarjeta-opinion__avatar"
+                            style="background:rgba(255,255,255,0.18);color:#fff">ER</span>
+                        <div>
+                            <p class="tarjeta-opinion__autor">Eduardo Ramírez <span>58 años · Barquisimeto</span></p>
+                            <p class="tarjeta-opinion__estrellas" aria-label="5 de 5 estrellas">★★★★★</p>
+                        </div>
+                    </div>
+                    <p class="tarjeta-opinion__texto">Llevé a mis dos hijos a ortodoncia y la doctora fue muy clara
+                        explicando cada paso del tratamiento, incluso con los tiempos de pago. Ya llevamos siete meses y
+                        se nota el avance.</p>
+                    <p class="tarjeta-opinion__servicio tarjeta-opinion__servicio--claro">Ortodoncia</p>
+                </article>
+
+                <article class="tarjeta-opinion">
+                    <div class="tarjeta-opinion__cabecera">
+                        <span class="tarjeta-opinion__avatar" style="background:#DDE9E2;color:#234F42">MT</span>
+                        <div>
+                            <p class="tarjeta-opinion__autor">Marisol T. <span>34 años</span></p>
+                            <p class="tarjeta-opinion__estrellas" aria-label="5 de 5 estrellas">★★★★★</p>
+                        </div>
+                    </div>
+                    <p class="tarjeta-opinion__texto">Fui por una limpieza de rutina y no tuve que esperar casi nada.
+                        Buena atención, sin vueltas.</p>
+                    <p class="tarjeta-opinion__servicio">Limpieza dental</p>
+                </article>
+
+                <article class="tarjeta-opinion">
+                    <div class="tarjeta-opinion__cabecera">
+                        <span class="tarjeta-opinion__avatar" style="background:#E4DEF2;color:#4B3480">CV</span>
+                        <div>
+                            <p class="tarjeta-opinion__autor">Camila V. <span>27 años</span></p>
+                            <p class="tarjeta-opinion__estrellas" aria-label="4 de 5 estrellas">★★★★☆</p>
+                        </div>
+                    </div>
+                    <p class="tarjeta-opinion__texto">Se me partió una muela un domingo en la noche y me atendieron al
+                        día siguiente temprano. Eso lo valoro mucho.</p>
+                    <p class="tarjeta-opinion__servicio">Urgencias</p>
+                </article>
+
+                <article class="tarjeta-opinion">
+                    <div class="tarjeta-opinion__cabecera">
+                        <span class="tarjeta-opinion__avatar" style="background:#DDE9E2;color:#234F42">JF</span>
+                        <div>
+                            <p class="tarjeta-opinion__autor">Jesús Fernández <span>45 años</span></p>
+                            <p class="tarjeta-opinion__estrellas" aria-label="5 de 5 estrellas">★★★★★</p>
+                        </div>
+                    </div>
+                    <p class="tarjeta-opinion__texto">Me hice unas carillas y el resultado se ve natural, no exagerado.
+                        Tomó tres citas en total, cada una de menos de una hora.</p>
+                    <p class="tarjeta-opinion__servicio">Estética dental</p>
+                </article>
+
+                <article class="tarjeta-opinion">
+                    <div class="tarjeta-opinion__cabecera">
+                        <span class="tarjeta-opinion__avatar" style="background:#F2E7D8;color:#8A5A22">PN</span>
+                        <div>
+                            <p class="tarjeta-opinion__autor">Paola Núñez <span>22 años</span></p>
+                            <p class="tarjeta-opinion__estrellas" aria-label="5 de 5 estrellas">★★★★★</p>
+                        </div>
+                    </div>
+                    <p class="tarjeta-opinion__texto">Le tengo pánico al dentista desde niña. En la primera consulta me
+                        dejaron hacer todas las preguntas que quise antes de tocarme nada. Eso ayudó bastante.</p>
+                    <p class="tarjeta-opinion__servicio">Primera consulta</p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- ===================== IMÁGENES DE EJEMPLO ===================== -->
+        <section class="seccion galeria" aria-labelledby="galeria-titulo">
+            <p class="seccion__eyebrow">Instalaciones</p>
+            <h2 id="galeria-titulo" class="seccion__titulo">Conoce el consultorio</h2>
+
+            <div class="marcador-imagen">
+                <span>Imagen del local (imagen de muestra para el cliente)</span>
+            </div>
+
+            <div class="tarjeta-odontologo">
+                <div class="marcador-imagen marcador-imagen--redondo">
+                    <span>Imagen del odontólogo (imagen de muestra para el cliente)</span>
+                </div>
+                <div class="tarjeta-odontologo__info">
+                    <h3>Dra. Lyliana Gonzales</h3>
+                    <p class="tarjeta-odontologo__meta">41 años · 15 años de experiencia · Rehabilitación oral y
+                        estética dental</p>
+                    <p>Egresada con posgrado en rehabilitación oral, la Dra. Gonzales combina un trato <em
+                            class="resaltado">pausado</em> con procedimientos actualizados. Su enfoque prioriza explicar
+                        cada tratamiento antes de iniciarlo.</p>
+                    <svg class="tarjeta-odontologo__firma" viewBox="0 0 220 60" aria-hidden="true">
+                        <path
+                            d="M6 40c8-22 18-30 24-22 5 7-2 24-8 26-6 2-2-14 8-18 12-5 22 2 20 12-1 6-9 6-9-2 0-10 14-16 24-12 8 3 6 12-2 12-6 0-4-8 4-10 10-2 20 4 26 2 4-1 6-6 10-6 5 0 6 8 12 6 5-2 6-10 12-8 4 1 4 8 10 6"
+                            fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== LEGAL / DEMO ===================== -->
+        <section class="seccion bloque-legal" aria-labelledby="legal-titulo">
+            <p class="seccion__eyebrow">Privacidad</p>
+            <h2 id="legal-titulo" class="seccion__titulo">Antes de continuar</h2>
+            <p>Los datos que ingresas en el formulario de citas se usan únicamente para gestionar tu agenda y
+                contactarte por WhatsApp o teléfono. No se comparten con terceros.</p>
+            <p class="bloque-legal__aviso">Este sitio es una demostración para mostrar el funcionamiento a un cliente.
+                Los nombres, datos de contacto y ubicación son ficticios.</p>
+        </section>
+
+    </main>
+
+    <footer class="pie">
+        <p class="pie__marca">Clínica Dental Vergel</p>
+        <p>Odontología general y estética dental · 2026</p>
+        <p class="pie__demo">Sitio demostrativo</p>
+    </footer>
+
+    <div class="cta-flotante">
+        <a href="#agenda" class="boton boton--primario">Agendar cita</a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
